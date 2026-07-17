@@ -1,0 +1,52 @@
+.content-body{
+    padding: 10px
+}
+.gray-bg-color {
+    background-color: #dbdbdb;
+}
+
+.redish-bg-color {
+    background-color: #e0332c;
+}
+
+.redish-color {
+    color: #e0332c;
+}
+
+
+.white-bg-color{
+    background-color: #fff;
+}
+
+.white-color{
+    color: #fff;
+}
+
+.text-center{
+    text-align: center;
+}
+
+.text-right{
+    text-align: right;
+}
+
+
+.banner{
+    padding: 15px
+}
+.banner img {
+    width: 100px;
+    border-radius: 50%;
+    border: 1px solid black;
+}
+
+
+
+.profile-content{
+    padding: 15px;
+}
+
+
+.profile-content button{
+    padding: 10px;
+}
