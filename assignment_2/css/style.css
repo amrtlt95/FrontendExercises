@@ -1,0 +1,53 @@
+.clear-fix {
+    clear: both;
+}
+
+.success-bg-color {
+
+    background-color: #e1faeb;
+}
+
+.success-color {
+    color: #00d24c;
+}
+
+.card-btn {
+    background-color: transparent;
+    border: none;
+    float: right;
+    font-size: 15px;
+}
+
+.pending-bg-color {
+    background-color: #fffbe8;
+}
+
+.pending-color {
+    color: #ec9e00;
+}
+
+
+.fail-bg-color {
+
+    background-color: #fffde7;
+}
+
+.fail-color {
+    color: #dd0000;
+}
+
+.card {
+    border-radius: 10px;
+    padding: 10px;
+    width: 40%;
+    margin-block-end: 15px
+}
+
+.card img {
+    width: 15px;
+    float: left;
+}
+
+.card-text {
+    margin-inline-start: 10%;
+}
